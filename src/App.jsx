@@ -16,8 +16,8 @@ function App() {
       <h1 style={{ fontSize: "40px", color: "#1A237E", textAlign: "center" }}>Counter App</h1>
       <p style={{ textAlign: "center", marginTop: "30px", fontSize: "20px", color: "#1A237E", fontWeight: "bold" }}>Count value is : {count} </p>
       <div style={{ display: "flex", justifyContent: "center", marginTop: "40px" }}>
-        <button onClick={increment}>Increment</button>
-        <button onClick={decrement}>Decrement</button>
+        <button onClick={increment}>+</button>
+        <button onClick={decrement}>-</button>
         <button onClick={() => setCount(0)}>Reset</button>
       </div>
     </div>
